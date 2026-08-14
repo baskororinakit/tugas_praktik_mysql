@@ -1,0 +1,48 @@
+body {
+    background-color: rgb(215, 210, 210);
+}
+
+input {
+    display:flex;
+    margin: 1rem;
+    border: none;
+    background-color: rgba(236, 233, 233, 0.336);
+    backdrop-filter: (blur(9px));
+    color: white;
+    border-radius: 4px;
+    padding: 9px;
+    
+}
+
+button {
+    margin: 1rem;
+    background-color: rgba(255, 255, 255, 0.336);
+    backdrop-filter: (blur(9px));
+    color: rgb(50, 47, 47);
+    border: none;
+    border-radius: 10px;
+}
+
+table {
+    justify-content: center;
+    display: flex;
+    margin-top: 2rem;
+    /* background-color: orange; */
+}
+
+form {
+    display: flex;
+    justify-content: center;
+
+}
+
+
+th {
+    background-color: rgb(21, 82, 135);
+    color: white ;
+    padding: 10px 100px;
+}
+
+td {
+    background-color: rgb(191, 189, 185);
+}
