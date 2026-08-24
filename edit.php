@@ -32,14 +32,17 @@
         <input type="hidden" name="id" value="<?php echo $row['id'];?>">
 
         <input type="text" 
+        placeholder="Username"
         name="username" 
         value="<?php echo $row ['username'];?>" 
         required>
-        <input type="text" 
+        <input type="text"
+        placeholder="Kelass" 
         name="kelas" 
         value="<?php echo $row ['kelas'];?>" 
         required>
-        <input type="text" 
+        <input type="text"
+        placeholder="Email" 
         name="email" 
         value="<?php echo $row ['email'];?>" 
         required>
