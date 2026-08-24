@@ -1,14 +1,16 @@
 body {
-    background-color: rgb(215, 210, 210);
+    background-color: white;
 }
 
 input {
     display:flex;
     margin: 1rem;
     border: none;
-    background-color: rgba(236, 233, 233, 0.336);
+    background-color: rgba(255, 248, 248, 0.486);
     backdrop-filter: (blur(9px));
-    color: white;
+    /* color: rgb(117, 116, 116); */
+    color: rgb(50, 47, 47);
+
     border-radius: 4px;
     padding: 9px;
     

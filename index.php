@@ -37,6 +37,7 @@
             <th>Nama Siswa</th>
             <th>Kelas</th>
             <th>Email</th>
+            <th>Aksi</th>
         </tr>
 
         <?php while ($row =mysqli_fetch_assoc($result)) {?>
@@ -45,6 +46,15 @@
                 <td><?php echo$row['username']; ?></td>
                 <td><?php echo$row['kelas']; ?></td>
                 <td><?php echo$row['email']; ?></td>
+
+                <td>
+                    <a href="edit.php?id=<?php echo $row ['id'];?>">Edit</a>
+
+                    <a href="hapus.php?id=<?php echo $row ['id'];?>"
+                        onclick="return confirm('Yakin ingin menghapus data ini?')">
+                        Hapus
+                    </a>
+                </td>
             </tr>
 
         <?php } ?>
