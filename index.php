@@ -1,4 +1,11 @@
 <?php
+    session_start();
+
+    if (!isset($_SESSION['login']) || $_SESSION['login'] !== true) {
+        header("Location: ../auth/login.php");
+        exit;
+}
+    
     include "config/koneksi.php";
 
     if(isset($_GET['id'])) {
@@ -24,6 +31,9 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a href="dashboard.php">
+            Kembali Ke Dashboard
+        </a>
     <form action="addData.php" method="POST">
         <input type="text" name="username" placeholder="Masukkan Nama" required>
         <input type="text" name="kelas" placeholder="Masukkan Kelas" required>
